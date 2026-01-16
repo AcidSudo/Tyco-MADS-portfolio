@@ -1,0 +1,2 @@
+# Summary week 3
+This week was all about timeseries and trying to understand attention as well. You can find my struggle in the [notebook](./experiments.ipynb) and the [report](./Report%20hypertuning%20rnn.pdf) here.

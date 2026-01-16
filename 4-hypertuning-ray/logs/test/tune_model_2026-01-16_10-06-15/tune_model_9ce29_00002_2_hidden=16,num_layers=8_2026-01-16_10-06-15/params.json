@@ -1,0 +1,11 @@
+{
+  "dropout": 0.1,
+  "epochs": 100,
+  "hidden": 16,
+  "input_size": 3,
+  "num_layers": 8,
+  "optimizer": "<class 'torch.optim.adamw.AdamW'>",
+  "skip_every": 1,
+  "tune_dir": "/Users/tyco/Desktop/MADS/Jaar_2/Tyco-Portfolio/4-hypertuning-ray/logs/test",
+  "use_skip": true
+}

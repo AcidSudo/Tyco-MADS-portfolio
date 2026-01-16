@@ -1,0 +1,22 @@
+[project]
+name = "Tyco-portfolio"
+version = "0.1.0"
+description = "Welcome to my portfolio"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "hyperopt>=0.2.7",
+    "mads-datasets[torch]>=0.3.14",
+    "mltrainer>=0.2.5",
+    "plotly>=6.5.1",
+    "tomlserializer>=0.2.0",
+    "ray[tune]>=2.9.0",
+    "visualize>=0.5.1",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "notebooktester>=0.2.1",
+    "ruff>=0.12.11",
+]

@@ -1,0 +1,8 @@
+{
+  "epochs": 30,
+  "hidden": 16,
+  "input_size": 3,
+  "num_layers": 8,
+  "optimizer": "<class 'torch.optim.adamw.AdamW'>",
+  "tune_dir": "/Users/tyco/Desktop/MADS/Jaar_2/Tyco-Portfolio/4-hypertuning-ray/logs/test"
+}

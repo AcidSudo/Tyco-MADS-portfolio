@@ -1,0 +1,23 @@
+[model]
+training = true
+num_classes = 10
+units1 = 512
+units2 = 512
+units3 = 512
+units4 = 512
+units5 = 512
+units6 = 512
+units7 = 512
+units8 = 512
+
+[types]
+training = "bool"
+num_classes = "int"
+units1 = "int"
+units2 = "int"
+units3 = "int"
+units4 = "int"
+units5 = "int"
+units6 = "int"
+units7 = "int"
+units8 = "int"

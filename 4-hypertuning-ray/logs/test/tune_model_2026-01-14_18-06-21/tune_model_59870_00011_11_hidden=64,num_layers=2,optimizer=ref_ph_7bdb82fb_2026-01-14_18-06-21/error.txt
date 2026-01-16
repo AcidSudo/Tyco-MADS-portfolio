@@ -1,0 +1,18 @@
+Failure # 1 (occurred at 2026-01-14_18-10-28)
+[36mray::ImplicitFunc.train()[39m (pid=78501, ip=127.0.0.1, actor_id=d8cefd8ab670d68b3606127f01000000, repr=tune_model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tyco/Desktop/MADS/Jaar_2/Tyco-Portfolio/.venv/lib/python3.12/site-packages/ray/tune/trainable/trainable.py", line 331, in train
+    raise skipped from exception_cause(skipped)
+  File "/Users/tyco/Desktop/MADS/Jaar_2/Tyco-Portfolio/.venv/lib/python3.12/site-packages/ray/air/_internal/util.py", line 107, in run
+    self._ret = self._target(*self._args, **self._kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tyco/Desktop/MADS/Jaar_2/Tyco-Portfolio/.venv/lib/python3.12/site-packages/ray/tune/trainable/function_trainable.py", line 45, in <lambda>
+    training_func=lambda: self._trainable_func(self.config),
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tyco/Desktop/MADS/Jaar_2/Tyco-Portfolio/.venv/lib/python3.12/site-packages/ray/tune/trainable/function_trainable.py", line 261, in _trainable_func
+    output = fn()
+             ^^^^
+  File "/var/folders/pt/00xl4yzd64s0vbx9w9tzh94m0000gn/T/ipykernel_78418/2250021170.py", line 12, in tune_model
+NameError: name 'CNNConfig' is not defined

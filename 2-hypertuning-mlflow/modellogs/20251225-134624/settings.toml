@@ -1,0 +1,27 @@
+[model]
+epochs = 200
+metrics = ["Accuracy"]
+logdir = "modellogs"
+train_steps = 50
+valid_steps = 50
+reporttypes = ["ReportTypes.MLFLOW", "ReportTypes.TOML"]
+earlystop_kwargs = "None"
+[model.optimizer_kwargs]
+lr = 0.001
+weight_decay = 1e-05
+
+[model.scheduler_kwargs]
+factor = 0.1
+patience = 10
+
+
+[types]
+epochs = "int"
+metrics = "list"
+logdir = "PosixPath"
+train_steps = "int"
+valid_steps = "int"
+reporttypes = "list"
+optimizer_kwargs = "dict"
+scheduler_kwargs = "dict"
+earlystop_kwargs = "NoneType"

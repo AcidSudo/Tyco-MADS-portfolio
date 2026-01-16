@@ -1,0 +1,7 @@
+{
+  "epochs": 1,
+  "hidden": 407,
+  "input_channels": 3,
+  "num_layers": 3,
+  "tune_dir": "/Users/tyco/Desktop/MADS/Jaar_2/Tyco-Portfolio/4-hypertuning-ray/logs/test"
+}

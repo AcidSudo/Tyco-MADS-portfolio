@@ -1,0 +1,2 @@
+valid_loss,train_loss,accuracy,timestamp,checkpoint_dir_name,done,training_iteration,trial_id,date,time_this_iter_s,time_total_s,pid,hostname,node_ip,time_since_restore,iterations_since_restore
+1.6123454570770264,1.6061503394790317,0.25,1768242963,,True,1,8992d_00000,2026-01-12_19-36-03,429.8251838684082,429.8251838684082,62666,MacBook-Air-2.local,127.0.0.1,429.8251838684082,1
